@@ -125,10 +125,11 @@ if (watch) {
   console.log("Watching for changes...");
   context.watch();
 
-  const { host, port } = await context.serve({
+  const { hosts, port } = await context.serve({
     servedir: "dist",
     port: 3050,
   });
+  const host = hosts[0];
 
   const headers = {
     "access-control-allow-origin": "*" /* @dev First, read about security */,
