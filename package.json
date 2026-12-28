@@ -9,21 +9,23 @@
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.29.9",
-    "esbuild": "^0.20.2",
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
     "esbuild-plugin-eslint": "^0.3.12",
     "esbuild-plugin-inline-import": "^1.1.0",
-    "eslint": "^8.57.1",
-    "eslint-config-prettier": "^9.1.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
     "postcss": "^8.5.31",
     "postcss-url": "^10.1.4",
     "prettier": "^3.9.10"
   },
   "dependencies": {
     "axios": "^1.20.0",
-    "chalk": "^5.6.2",
+    "chalk": "^6.0.1",
     "esbuild-plugin-copy": "^2.1.1",
     "i18n": "^0.15.4",
-    "i18next": "^24.2.3",
+    "i18next": "^27.2.12",
     "moment": "^2.31.0"
   }
 }
