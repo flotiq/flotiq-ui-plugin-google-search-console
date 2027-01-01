@@ -8,7 +8,7 @@
     "lint": "eslint ."
   },
   "devDependencies": {
-    "@babel/eslint-parser": "^7.29.9",
+    "@babel/eslint-parser": "^8.1.8",
     "@eslint/js": "^10.0.1",
     "esbuild": "^0.28.2",
     "esbuild-plugin-eslint": "^0.3.12",
